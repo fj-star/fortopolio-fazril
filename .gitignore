@@ -1,0 +1,15 @@
+/node_modules
+/portfolio/node_modules/
+/.next/
+/portfolio/.next/
+/out/
+/portfolio/out/
+.env*.local
+/portfolio/.env*.local
+.vercel
+/portfolio/.vercel
+*.tsbuildinfo
+/portfolio/*.tsbuildinfo
+next-env.d.ts
+/portfolio/next-env.d.ts
+.DS_Store
