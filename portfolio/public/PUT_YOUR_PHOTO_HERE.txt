@@ -1,0 +1,1 @@
+Ganti file ini dengan foto kamu bernama "photo.jpg" (rasio potret, misal 800x1000px) di folder /public ini.
