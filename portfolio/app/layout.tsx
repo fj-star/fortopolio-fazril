@@ -19,8 +19,8 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Nama Kamu — Software Engineer',
-  description: 'Portofolio pribadi — proyek, keahlian, dan kontak.',
+  title: 'Muhamad Fazril',
+  description: 'Portfolio personal — projects, skills, awards, and contact.',
 };
 
 export default function RootLayout({
@@ -29,9 +29,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id">
+    <html lang="id" suppressHydrationWarning>
       <body
-        className={`${display.variable} ${body.variable} ${mono.variable} bg-paper text-ink font-body antialiased`}
+        className={`${display.variable} ${body.variable} ${mono.variable} bg-paper text-ink font-body antialiased dark:bg-[#12110f] dark:text-stone-100`}
       >
         {children}
       </body>

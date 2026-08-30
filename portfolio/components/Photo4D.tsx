@@ -60,9 +60,7 @@ export default function Photo4D() {
         <div className="absolute inset-0 pointer-events-none ring-1 ring-inset ring-black/5 rounded-2xl" />
       </div>
 
-      <p className="mt-3 text-center md:text-left text-xs font-mono text-graphite">
-        gerakkan kursor di atas foto ↑
-      </p>
+      
     </div>
   );
 }
